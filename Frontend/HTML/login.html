@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYLENS | Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="brand auth-brand" href="index.html"><span class="brand-mark">✦</span> SKYLENS</a>
+    <p class="eyebrow">GPS-BASED DRONE SURVEY SYSTEM</p>
+    <h1>Welcome back</h1>
+    <p class="muted">Sign in to continue to your mission dashboard.</p>
+    <form id="loginForm" class="form-stack">
+      <label>Email address<input id="loginEmail" type="email" placeholder="you@example.com" required></label>
+      <label>Password<input id="loginPassword" type="password" placeholder="Enter password" required></label>
+      <div class="form-between"><label class="check-label"><input type="checkbox" id="rememberMe"> Remember me</label><a href="#" id="forgotLink">Forgot password?</a></div>
+      <button class="btn btn-primary btn-full" type="submit">Sign in <span>→</span></button>
+      <p id="loginMessage" class="form-message" aria-live="polite"></p>
+    </form>
+    <p class="auth-switch">New to SKYLENS? <a href="register.html">Create an account</a></p>
+    <p class="demo-note">Demo mode: create an account or use any email and password after registering.</p>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>

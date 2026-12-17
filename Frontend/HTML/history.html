@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYLENS | Mission History</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-page">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">✦</span> SKYLENS</a>
+    <p class="side-caption">WORKSPACE</p>
+    <nav class="side-nav"><a class="nav-link " href="dashboard.html"><span class="nav-icon">▦</span>Dashboard</a>
+<a class="nav-link " href="survey.html"><span class="nav-icon">⌖</span>Survey Planning</a>
+<a class="nav-link " href="simulation.html"><span class="nav-icon">◇</span>3D Simulation</a>
+<a class="nav-link active" href="history.html"><span class="nav-icon">◷</span>Mission History</a>
+<a class="nav-link " href="reports.html"><span class="nav-icon">▤</span>Reports</a></nav>
+    <div class="sidebar-bottom">
+      <div class="user-mini"><div class="avatar" id="userAvatar">U</div><div><strong id="sideUserName">Survey User</strong><small>Project operator</small></div></div>
+      <button class="nav-link logout-btn" id="logoutBtn"><span class="nav-icon">↪</span>Sign out</button>
+    </div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div><p class="eyebrow">DRONE SURVEY WORKSPACE</p><h1>Mission History</h1></div>
+      <div class="topbar-right"><span class="status-dot"></span><span class="muted small">Demo workspace</span><div class="avatar" id="topAvatar">U</div></div>
+    </header>
+    <section class="page-intro"><p>Browse saved demo missions and review their survey details.</p></section>
+    
+<section class="panel">
+  <div class="panel-heading wrap-heading"><div><h2>All missions</h2><p class="muted">Missions saved in this browser</p></div><div class="toolbar"><input id="historySearch" class="search-input" placeholder="Search missions..."><select id="statusFilter"><option value="all">All statuses</option><option value="Completed">Completed</option><option value="Pending">Pending</option></select></div></div>
+  <div class="table-wrap"><table><thead><tr><th>Mission ID</th><th>Mission name</th><th>Location</th><th>Area</th><th>Altitude</th><th>Schedule (From → To)</th><th>Status</th><th>Action</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+  <div id="emptyHistory" class="empty-state" hidden>No missions found. Create one from Survey Planning.</div>
+</section>
+
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/history.js"></script>
+</body>
+</html>

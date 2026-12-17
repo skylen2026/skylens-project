@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYLENS | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-page">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">✦</span> SKYLENS</a>
+    <p class="side-caption">WORKSPACE</p>
+    <nav class="side-nav"><a class="nav-link active" href="dashboard.html"><span class="nav-icon">▦</span>Dashboard</a>
+<a class="nav-link " href="survey.html"><span class="nav-icon">⌖</span>Survey Planning</a>
+<a class="nav-link " href="simulation.html"><span class="nav-icon">◇</span>3D Simulation</a>
+<a class="nav-link " href="history.html"><span class="nav-icon">◷</span>Mission History</a>
+<a class="nav-link " href="reports.html"><span class="nav-icon">▤</span>Reports</a></nav>
+    <div class="sidebar-bottom">
+      <div class="user-mini"><div class="avatar" id="userAvatar">U</div><div><strong id="sideUserName">Survey User</strong><small>Project operator</small></div></div>
+      <button class="nav-link logout-btn" id="logoutBtn"><span class="nav-icon">↪</span>Sign out</button>
+    </div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div><p class="eyebrow">DRONE SURVEY WORKSPACE</p><h1>Dashboard</h1></div>
+      <div class="topbar-right"><span class="status-dot"></span><span class="muted small">Demo workspace</span><div class="avatar" id="topAvatar">U</div></div>
+    </header>
+    <section class="page-intro"><p>Monitor survey activity and manage your drone missions from one place.</p></section>
+    
+<section class="stats-grid">
+  <article class="stat-card"><div class="stat-top"><span>Total missions</span><span class="stat-icon blue">⌖</span></div><strong id="totalMissions">08</strong><small class="positive">All planned missions</small></article>
+  <article class="stat-card"><div class="stat-top"><span>Completed</span><span class="stat-icon green">✓</span></div><strong id="completedMissions">05</strong><small class="positive">Mission status: completed</small></article>
+  <article class="stat-card"><div class="stat-top"><span>Pending</span><span class="stat-icon orange">◷</span></div><strong id="pendingMissions">03</strong><small class="muted">Awaiting execution</small></article>
+  <article class="stat-card"><div class="stat-top"><span>Survey coverage</span><span class="stat-icon purple">▧</span></div><strong>24.6 <em>ha</em></strong><small class="positive">Sample project data</small></article>
+</section>
+<section class="content-grid dashboard-grid">
+  <article class="panel panel-large">
+    <div class="panel-heading"><div><h2>Mission overview</h2><p class="muted">Your recent survey activity</p></div><a class="text-link" href="history.html">View history →</a></div>
+    <div class="chart-wrap"><div class="chart-y"><span>12</span><span>9</span><span>6</span><span>3</span><span>0</span></div><div class="bar-chart"><div class="chart-gridlines"></div><div class="bar-group"><i style="height:45%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:88%"></i><i style="height:62%"></i><i style="height:95%"></i><i style="height:72%"></i><i style="height:82%"></i><small>Mon</small><small>Tue</small><small>Wed</small><small>Thu</small><small>Fri</small><small>Sat</small><small>Sun</small><small>Today</small></div></div></div>
+    <div class="chart-legend"><span><i class="legend-dot"></i> Survey missions</span><span class="muted">Illustrative sample chart</span></div>
+  </article>
+  <article class="panel quick-panel">
+    <div class="panel-heading"><div><h2>Quick actions</h2><p class="muted">Start your next task</p></div></div>
+    <a class="quick-action" href="survey.html"><span class="quick-icon">⌖</span><span><strong>Plan a survey</strong><small>Select an area and generate waypoints</small></span><b>→</b></a>
+    <a class="quick-action" href="simulation.html"><span class="quick-icon">◇</span><span><strong>Open simulation</strong><small>Preview drone movement</small></span><b>→</b></a>
+    <a class="quick-action" href="reports.html"><span class="quick-icon">▤</span><span><strong>View reports</strong><small>Review mission summaries</small></span><b>→</b></a>
+  </article>
+</section>
+<section class="panel">
+  <div class="panel-heading"><div><h2>Recent missions</h2><p class="muted">Latest activity in your workspace</p></div><a class="text-link" href="history.html">All missions →</a></div>
+  <div class="table-wrap"><table><thead><tr><th>Mission</th><th>Location</th><th>Date</th><th>Coverage</th><th>Status</th></tr></thead><tbody id="recentMissionRows"></tbody></table></div>
+</section>
+
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

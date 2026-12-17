@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYLENS | 3D Drone Simulation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-page">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">✦</span> SKYLENS</a>
+    <p class="side-caption">WORKSPACE</p>
+    <nav class="side-nav"><a class="nav-link " href="dashboard.html"><span class="nav-icon">▦</span>Dashboard</a>
+<a class="nav-link " href="survey.html"><span class="nav-icon">⌖</span>Survey Planning</a>
+<a class="nav-link active" href="simulation.html"><span class="nav-icon">◇</span>3D Simulation</a>
+<a class="nav-link " href="history.html"><span class="nav-icon">◷</span>Mission History</a>
+<a class="nav-link " href="reports.html"><span class="nav-icon">▤</span>Reports</a></nav>
+    <div class="sidebar-bottom">
+      <div class="user-mini"><div class="avatar" id="userAvatar">U</div><div><strong id="sideUserName">Survey User</strong><small>Project operator</small></div></div>
+      <button class="nav-link logout-btn" id="logoutBtn"><span class="nav-icon">↪</span>Sign out</button>
+    </div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div><p class="eyebrow">DRONE SURVEY WORKSPACE</p><h1>3D Drone Simulation</h1></div>
+      <div class="topbar-right"><span class="status-dot"></span><span class="muted small">Demo workspace</span><div class="avatar" id="topAvatar">U</div></div>
+    </header>
+    <section class="page-intro"><p>Preview a conceptual drone route and monitor simulated flight progress.</p></section>
+    
+<section class="simulation-layout">
+  <article class="panel simulation-panel">
+    <div class="panel-heading"><div><h2>Flight simulator</h2><p class="muted">Interactive browser-based demonstration</p></div><span class="live-tag" id="flightStatus">STANDBY</span></div>
+    <div class="sim-stage" id="simStage">
+      <div class="sim-stars"></div><div class="sim-horizon"></div>
+      <div class="sim-route"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="drone-model" id="droneModel"><span class="drone-body">✥</span><span class="rotor r1"></span><span class="rotor r2"></span><span class="rotor r3"></span><span class="rotor r4"></span></div>
+      <div class="sim-hud"><span>ALT <b id="simAltitude">0 m</b></span><span>GPS <b>LOCKED*</b></span><span>MODE <b>DEMO</b></span></div>
+      <div class="sim-caption">SKYLENS / FLIGHT PREVIEW</div>
+    </div>
+    <div class="sim-controls"><button class="btn btn-primary" id="startFlight">▶ Start flight</button><button class="btn btn-secondary" id="pauseFlight" disabled>Ⅱ Pause</button><button class="btn btn-outline" id="resetFlight">↺ Reset</button></div>
+    <p class="muted tiny">*GPS lock is illustrative only. This is a visual simulation, not a real drone controller.</p>
+  </article>
+  <aside class="panel telemetry-panel">
+    <div class="panel-heading"><div><h2>Flight telemetry</h2><p class="muted">Simulated values</p></div></div>
+    <div class="telemetry-item"><span>Flight progress</span><strong id="progressText">0%</strong></div><div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+    <div class="telemetry-grid"><div><small>Altitude</small><strong id="telemetryAltitude">0 m</strong></div><div><small>Waypoints</small><strong>05</strong></div><div><small>Speed</small><strong id="telemetrySpeed">0 m/s</strong></div><div><small>Est. time</small><strong>04:30</strong></div></div>
+    <div class="notice-box">Demo simulation only. Do not use these values to operate a physical aircraft.</div>
+  </aside>
+</section>
+
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/simulation.js"></script>
+</body>
+</html>
